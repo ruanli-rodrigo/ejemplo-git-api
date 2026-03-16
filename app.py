@@ -17,3 +17,10 @@ def status():
 
 if __name__ == "__main__":
     app.run(debug=True)
+
+@app.route("/users")
+def users():
+    return jsonify([
+        {"id": 1, "name": "Ana"},
+        {"id": 2, "name": "Pedro"}
+    ])
